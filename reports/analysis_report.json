@@ -1,0 +1,10 @@
+{
+    "url": "http://example.com/login",
+    "risk_score": 25,
+    "risk_level": "MEDIUM",
+    "findings": [
+        "Website does not use HTTPS.",
+        "Suspicious keyword detected: login"
+    ],
+    "analyzed_at": "2026-12-17T23:45:00"
+}
